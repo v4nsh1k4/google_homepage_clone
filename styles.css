@@ -1,0 +1,119 @@
+body {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+#h61{
+    color: black;
+    text-align: left;
+}
+#h62{
+    color: black;
+    text-align: right;
+}
+#google {
+    /* color: #4285f4; */
+    letter-spacing: -10px;
+    font-size: 70px;
+    font-family: arial, sans-serif;
+    margin-bottom: 20px;
+}
+#search{
+    text-align: justify;
+}
+a:link{
+    color:white;
+    text-decoration: none;
+}  
+a:visited{
+    color:blueviolet
+}
+a:hover{
+    text-decoration: underline;
+}
+a:active{
+    color:rgb(13, 174, 40);
+}
+input:focus {
+ outline: none;
+ box-shadow: 0 0 0 3px
+ rgba(66, 133, 244, 0.4);
+}
+button:hover {
+ background: #e8e8e8;
+ cursor: pointer;
+ text-decoration: underline;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 20px;
+}
+.nav-left a, .nav-right a {
+    margin-left: 16px;
+    color: #202124;
+    /* text-decoration: none; */
+    font-size: 13px;
+}
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 80px;
+}
+.search-bar {
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 10px 16px;
+    width: 550px;
+    display: flex;
+}
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    background: transparent;
+    box-shadow: none;
+}
+.search-bar :hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+.buttons button {
+    background: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.buttons button:hover {
+    border-color: #dadce0;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    background: #2f2727;
+    border-top: 1px solid #e4e4e4;
+    padding: 15px 24px;
+}
+.footer-left, .footer-right {
+    display: flex;
+    gap: 20px;
+}
+footer a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+}
